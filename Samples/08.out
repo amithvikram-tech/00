@@ -1,0 +1,41 @@
+1 Build N  2 Show  3 +End  4 -End
+5 +Front  6 -Front  7 Exit
+Enter N
+SSN Name Dept Job Salary Phone
+SSN Name Dept Job Salary Phone
+1 Build N  2 Show  3 +End  4 -End
+5 +Front  6 -Front  7 Exit
+A A CS Dev 15.50 01234
+B B CS Dev 15.50 01234
+Count 2
+1 Build N  2 Show  3 +End  4 -End
+5 +Front  6 -Front  7 Exit
+SSN Name Dept Job Salary Phone
+1 Build N  2 Show  3 +End  4 -End
+5 +Front  6 -Front  7 Exit
+C
+1 Build N  2 Show  3 +End  4 -End
+5 +Front  6 -Front  7 Exit
+SSN Name Dept Job Salary Phone
+1 Build N  2 Show  3 +End  4 -End
+5 +Front  6 -Front  7 Exit
+C
+1 Build N  2 Show  3 +End  4 -End
+5 +Front  6 -Front  7 Exit
+A A CS Dev 15.50 01234
+B B CS Dev 15.50 01234
+Count 2
+1 Build N  2 Show  3 +End  4 -End
+5 +Front  6 -Front  7 Exit
+B
+1 Build N  2 Show  3 +End  4 -End
+5 +Front  6 -Front  7 Exit
+A
+1 Build N  2 Show  3 +End  4 -End
+5 +Front  6 -Front  7 Exit
+Count 0
+1 Build N  2 Show  3 +End  4 -End
+5 +Front  6 -Front  7 Exit
+Empty
+1 Build N  2 Show  3 +End  4 -End
+5 +Front  6 -Front  7 Exit

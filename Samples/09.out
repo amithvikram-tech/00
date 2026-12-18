@@ -1,0 +1,8 @@
+P = +6*x^2*y^2*z^1 -4*x^0*y^1*z^5 +3*x^3*y^1*z^1 +2*x^1*y^5*z^1 -2*x^1*y^1*z^3 
+Enter x y z
+P(x,y,z) = 5
+POLY1
+Term count, then coefficient and x y z exponents per term
+POLY2
+Term count, then coefficient and x y z exponents per term
+POLYSUM = +7*x^0*y^0*z^0 

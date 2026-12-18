@@ -1,0 +1,41 @@
+1 Build N  2 Show  3 +End  4 -End
+5 Push  6 Pop  7 Exit
+Enter N
+USN Name Branch Sem Phone
+USN Name Branch Sem Phone
+1 Build N  2 Show  3 +End  4 -End
+5 Push  6 Pop  7 Exit
+B B CS 2 01234
+A A CS 2 01234
+Count 2
+1 Build N  2 Show  3 +End  4 -End
+5 Push  6 Pop  7 Exit
+USN Name Branch Sem Phone
+1 Build N  2 Show  3 +End  4 -End
+5 Push  6 Pop  7 Exit
+C
+1 Build N  2 Show  3 +End  4 -End
+5 Push  6 Pop  7 Exit
+USN Name Branch Sem Phone
+1 Build N  2 Show  3 +End  4 -End
+5 Push  6 Pop  7 Exit
+C
+1 Build N  2 Show  3 +End  4 -End
+5 Push  6 Pop  7 Exit
+B B CS 2 01234
+A A CS 2 01234
+Count 2
+1 Build N  2 Show  3 +End  4 -End
+5 Push  6 Pop  7 Exit
+A
+1 Build N  2 Show  3 +End  4 -End
+5 Push  6 Pop  7 Exit
+B
+1 Build N  2 Show  3 +End  4 -End
+5 Push  6 Pop  7 Exit
+Count 0
+1 Build N  2 Show  3 +End  4 -End
+5 Push  6 Pop  7 Exit
+Empty
+1 Build N  2 Show  3 +End  4 -End
+5 Push  6 Pop  7 Exit

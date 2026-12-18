@@ -1,0 +1,14 @@
+1 Add  2 Delete  3 Show  4 Exit
+Enter character(s) without spaces
+Overflow: extra ignored
+Count 5 | q w a s z 
+1 Add  2 Delete  3 Show  4 Exit
+Count 5 | q w a s z 
+1 Add  2 Delete  3 Show  4 Exit
+Deleted q
+1 Add  2 Delete  3 Show  4 Exit
+Enter character(s) without spaces
+Count 5 | w a s z Y 
+1 Add  2 Delete  3 Show  4 Exit
+Count 5 | w a s z Y 
+1 Add  2 Delete  3 Show  4 Exit

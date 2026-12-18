@@ -1,0 +1,5 @@
+City count (1-100)
+Matrix rows (1 for edge i to j, else 0)
+Start city (1 to n)
+DFS 1 2 4 3
+BFS 1 2 3 4
