@@ -4,42 +4,43 @@
 char q[MAX];
 int front,count;
 
-void insert(int x){
-    q[(front+count)%MAX]=(char)x;
+void insert(char item){
+    if(count==MAX){ puts("Circular Queue overflow:"); return; }
+    q[(front+count)%MAX]=item;
     count++;
 }
-void removeQ(void){
-    if(!count){ puts("Underflow"); return; }
-    printf("Deleted %c\n",q[front]);
+void deleteq(void){
+    if(!count){ puts("Circular Queue underflow"); return; }
+    printf("Item deleted=%c\n",q[front]);
     front=(front+1)%MAX;
     count--;
 }
 void display(void){
     int i;
-    printf("Count %d | ",count);
+    if(!count){ puts("Circular Queue is empty"); return; }
+    puts("Contents of Circular Queue:");
     for(i=0;i<count;i++)
-        printf("%c ",q[(front+i)%MAX]);
-    puts("");
+        printf("%c%c",q[(front+i)%MAX],i+1<count?'\t':'\n');
 }
 int main(void){
-    int x; char c;
+    int choice,ch;
+    char item;
     for(;;){
-        puts("1 Add  2 Delete  3 Show  4 Exit");
-        if(scanf(" %c",&c)!=1 || c=='4') break;
-        if(c=='1'){
-            int full=0;
-            puts("Enter character(s) without spaces");
-            do x=getchar(); while(isspace(x));
-            while(x!=EOF && !isspace(x)){
-                if(count<MAX) insert(x);
-                else full=1;
-                x=getchar();
-            }
-            if(full) puts("Overflow: extra ignored");
-            display();
-        }else if(c=='2') removeQ();
-        else if(c=='3') display();
-        else puts("Invalid choice");
+        puts("...MENU...\n1.Insert into Circular Queue");
+        puts("2.Delete from Circular Queue");
+        puts("3.Display Circular Queue Contents\n4.Exit");
+        puts("Enter Your Choice:");
+        if(scanf("%d",&choice)!=1 || choice==4) break;
+        if(choice==1){
+            printf("Enter the item to be inserted:");
+            if(scanf(" %c",&item)!=1) break;
+            /* Only the first character of this token is an item. */
+            do ch=getchar(); while(ch!=EOF && !isspace(ch));
+            puts("");
+            insert(item);
+        }else if(choice==2) deleteq();
+        else if(choice!=3){ puts("Invalid Choice"); continue; }
+        display();
     }
     return 0;
 }

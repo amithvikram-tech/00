@@ -1,8 +1,49 @@
-P = +6*x^2*y^2*z^1 -4*x^0*y^1*z^5 +3*x^3*y^1*z^1 +2*x^1*y^5*z^1 -2*x^1*y^1*z^3 
-Enter x y z
-P(x,y,z) = 5
-POLY1
-Term count, then coefficient and x y z exponents per term
-POLY2
-Term count, then coefficient and x y z exponents per term
-POLYSUM = +7*x^0*y^0*z^0 
+~~~Menu~~~
+1.Represent and Evaluate a Polynomial P(x,y,z)
+2.Find the sum of two polynomials POLY1(x,y,z) and POLY2(x,y,z)
+3.Exit
+Enter your choice:
+~~~~Polynomial evaluation P(x,y,z)~~~
+Enter the no of terms in the polynomial:
+Enter the 1 term:
+Coef =
+Enter Pow(x) Pow(y) and Pow(z):
+Enter the 2 term:
+Coef =
+Enter Pow(x) Pow(y) and Pow(z):
+Representation of Polynomial for evaluation:
+3x^4y^4z^4 + 5x^2y^3z^4
+Enter the value of x,y and z:
+Result of polynomial evaluation is : 13061250
+~~~Menu~~~
+1.Represent and Evaluate a Polynomial P(x,y,z)
+2.Find the sum of two polynomials POLY1(x,y,z) and POLY2(x,y,z)
+3.Exit
+Enter your choice:
+Enter the POLY1(x,y,z):
+Enter the no of terms in the polynomial:
+Enter the 1 term:
+Coef =
+Enter Pow(x) Pow(y) and Pow(z):
+Enter the 2 term:
+Coef =
+Enter Pow(x) Pow(y) and Pow(z):
+Polynomial 1 is:
+3x^1y^2z^3 + 4x^4y^5z^6
+Enter the POLY2(x,y,z):
+Enter the no of terms in the polynomial:
+Enter the 1 term:
+Coef =
+Enter Pow(x) Pow(y) and Pow(z):
+Enter the 2 term:
+Coef =
+Enter Pow(x) Pow(y) and Pow(z):
+Polynomial 2 is:
+3x^2y^5z^3 + 2x^3y^4z^5
+Polynomial addition result:
+3x^2y^5z^3 + 2x^3y^4z^5 + 3x^1y^2z^3 + 4x^4y^5z^6
+~~~Menu~~~
+1.Represent and Evaluate a Polynomial P(x,y,z)
+2.Find the sum of two polynomials POLY1(x,y,z) and POLY2(x,y,z)
+3.Exit
+Enter your choice:

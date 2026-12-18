@@ -1,21 +1,20 @@
-Table size m (1-100)
-1 Insert ID Name  2 Show  3 Exit
-4-digit ID and name
-Slot 02
-1 Insert ID Name  2 Show  3 Exit
-4-digit ID and name
-Slot 00
-1 Insert ID Name  2 Show  3 Exit
-4-digit ID and name
-Slot 01
-1 Insert ID Name  2 Show  3 Exit
-4-digit ID and name
-Duplicate
-1 Insert ID Name  2 Show  3 Exit
-4-digit ID and name
-Full
-1 Insert ID Name  2 Show  3 Exit
-00 1004 B
-01 1007 C
-02 1001 A
-1 Insert ID Name  2 Show  3 Exit
+....HASH FUNCTION MENU....
+1.Insert
+2.Display
+3.Exit
+Enter the choice:
+Enter Employee Id:
+Enter Employee Name:
+....HASH FUNCTION MENU....
+1.Insert
+2.Display
+3.Exit
+Enter the choice:
+Contents of hash table
+H_Value	 Emp_id	 Emp_name
+63	 2463	 sathvik
+....HASH FUNCTION MENU....
+1.Insert
+2.Display
+3.Exit
+Enter the choice:

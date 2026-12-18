@@ -1,12 +1,24 @@
-# DSA curl practice
+# B24CS306L data structures lab
 
-Each program is standalone. Use one source file at a time in Dev-C++.
-The C and CPP directories contain the same code with different extensions.
+[Read all seven questions, solutions and sample runs](Questions.md)
+
+Use one source file at a time. The C and CPP folders contain identical programs. In 06 each insertion takes the first character of one token. In 07 and 08 enter one field per line. In 09 and 10 the extra question files cover the data in the problem statements.
+
+## Download in Windows Command Prompt
+
+Run in a fresh folder. Keep the spaces around -fLO.
+
+```bat
+curl.exe -fLO https://github.com/amithvikram-tech/00/archive/main.zip
+tar -xf main.zip
+cd 00-main
+start CPP
+```
 
 ## Download everything with Windows PowerShell
 
 ```powershell
-curl.exe -fL https://github.com/amithvikram-tech/00/archive/refs/heads/main.zip -o DSA.zip
+curl.exe -fL https://github.com/amithvikram-tech/00/archive/main.zip -o DSA.zip
 Expand-Archive .\DSA.zip -DestinationPath .\DSA
 explorer.exe .\DSA\00-main\CPP
 ```
@@ -51,17 +63,3 @@ curl.exe -fL "$base/CPP/06.cpp" -o 06.cpp
 
 Press Ctrl+C in the server window to stop it.
 
-## Programs
-
-| File | Exercise | Input |
-| --- | --- | --- |
-| 06 | Circular queue | Choose 1, enter qwaszx, then 3. The first five fit. The program reports overflow for x. |
-| 07 | Student singly linked list | Build at the front. Enter USN, name, branch, semester and phone. |
-| 08 | Employee doubly linked list | Build at the rear. Enter SSN, name, department, job, salary and phone. |
-| 09 | Circular polynomial lists | Enter x y z, then each term count and rows of coefficient and three exponents. |
-| 10 | Binary search tree | Choose 1, enter N and N integers. Equal keys go right. |
-| 11 | Directed graph | Enter N, the N by N binary matrix and start city from 1 to N. |
-| 12 | Linear probing | Enter table size 1 to 100. Use four-digit positive IDs and names. |
-
-See Samples for full examples. Use underscores for spaces in text fields.
-Use names up to 31 characters, jobs up to 23 and other text fields up to 15.

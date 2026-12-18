@@ -49,11 +49,14 @@ double eval(Term *h,double x,double y,double z){
 void readPoly(Term *h){
     int n,x,y,z;
     double c;
-    puts("Term count, then coefficient and x y z exponents per term");
+    int i;
+    puts("Enter the no of terms in the polynomial:");
     if(scanf("%d",&n)!=1 || n<0) exit(1);
-    while(n--){
-        if(scanf("%lf%d%d%d",&c,&x,&y,&z)!=4 || x<0 || y<0 || z<0)
-            exit(1);
+    for(i=0;i<n;i++){
+        printf("Enter the %d term:\nCoef =",i+1);
+        if(scanf("%lf",&c)!=1) exit(1);
+        puts("\nEnter Pow(x) Pow(y) and Pow(z):");
+        if(scanf("%d%d%d",&x,&y,&z)!=3 || x<0 || y<0 || z<0) exit(1);
         add(h,c,x,y,z);
     }
 }
@@ -65,8 +68,11 @@ void accumulate(Term *sum,Term *h){
 void show(Term *h){
     Term *t;
     if(h->next==h) printf("0");
-    for(t=h->next;t!=h;t=t->next)
-        printf("%+.12g*x^%d*y^%d*z^%d ",t->c,t->x,t->y,t->z);
+    for(t=h->next;t!=h;t=t->next){
+        if(t!=h->next) printf(t->c<0?" - ":" + ");
+        else if(t->c<0) printf("-");
+        printf("%.15gx^%dy^%dz^%d",t->c<0?-t->c:t->c,t->x,t->y,t->z);
+    }
     puts("");
 }
 void clearPoly(Term *h){
@@ -77,19 +83,32 @@ void clearPoly(Term *h){
     }
 }
 int main(void){
-    Term p,a,b,sum;
+    Term a,b,sum;
     double x,y,z;
-    init(&p); init(&a); init(&b); init(&sum);
-    add(&p,6,2,2,1); add(&p,-4,0,1,5); add(&p,3,3,1,1);
-    add(&p,2,1,5,1); add(&p,-2,1,1,3);
-    printf("P = "); show(&p);
-    puts("Enter x y z");
-    if(scanf("%lf%lf%lf",&x,&y,&z)!=3) return 1;
-    printf("P(x,y,z) = %.12g\n",eval(&p,x,y,z));
-    puts("POLY1"); readPoly(&a);
-    puts("POLY2"); readPoly(&b);
-    accumulate(&sum,&a); accumulate(&sum,&b);
-    printf("POLYSUM = "); show(&sum);
-    clearPoly(&p); clearPoly(&a); clearPoly(&b); clearPoly(&sum);
+    int c;
+    init(&a); init(&b); init(&sum);
+    for(;;){
+        puts("~~~Menu~~~\n1.Represent and Evaluate a Polynomial P(x,y,z)");
+        puts("2.Find the sum of two polynomials POLY1(x,y,z) and POLY2(x,y,z)");
+        puts("3.Exit\nEnter your choice:");
+        if(scanf("%d",&c)!=1 || c==3) break;
+        if(c==1){
+            puts("~~~~Polynomial evaluation P(x,y,z)~~~");
+            readPoly(&a);
+            puts("Representation of Polynomial for evaluation:");
+            show(&a);
+            puts("Enter the value of x,y and z:");
+            if(scanf("%lf%lf%lf",&x,&y,&z)!=3) return 1;
+            printf("Result of polynomial evaluation is : %.15g\n",eval(&a,x,y,z));
+        }else if(c==2){
+            puts("Enter the POLY1(x,y,z):"); readPoly(&a);
+            puts("Polynomial 1 is:"); show(&a);
+            puts("Enter the POLY2(x,y,z):"); readPoly(&b);
+            puts("Polynomial 2 is:"); show(&b);
+            accumulate(&sum,&b); accumulate(&sum,&a);
+            puts("Polynomial addition result:"); show(&sum);
+        }else puts("Invalid choice");
+        clearPoly(&a); clearPoly(&b); clearPoly(&sum);
+    }
     return 0;
 }

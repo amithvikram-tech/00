@@ -15,45 +15,49 @@ Node *insert(Node *p,int k){
 }
 void walk(Node *p,int order){
     if(!p) return;
-    if(order==1) printf("%d ",p->key);
+    if(order==1) printf("%d\n",p->key);
     walk(p->left,order);
-    if(order==2) printf("%d ",p->key);
+    if(order==2) printf("%d\n",p->key);
     walk(p->right,order);
-    if(order==3) printf("%d ",p->key);
+    if(order==3) printf("%d\n",p->key);
 }
 int found(Node *p,int k){
     while(p && k!=p->key)
         p=k<p->key?p->left:p->right;
     return p!=NULL;
 }
+void clearTree(Node *p){
+    if(!p) return;
+    clearTree(p->left); clearTree(p->right);
+    free(p);
+}
 int main(void){
     int c,n,k;
     for(;;){
-        puts("1 Add N  2 Traverse  3 Search  4 Exit");
-        if(scanf("%d",&c)!=1){
-            if(scanf("%*s")==EOF) break;
-            puts("Invalid choice"); continue;
-        }
-        if(c==4) break;
+        puts("...BST MENU...\n1.Construct BST\n2.Preorder(DLR)");
+        puts("3.Inorder(LDR)\n4.Postorder(LRD)\n5.Search an Element");
+        puts("6.Exit\nEnter the choice:");
+        if(scanf("%d",&c)!=1 || c==6) break;
         if(c==1){
-            puts("Enter N");
-            if(scanf("%d",&n)!=1) return 1;
+            puts("Enter the number of elements:");
+            if(scanf("%d",&n)!=1) break;
             if(n<0){ puts("Invalid N"); continue; }
-            printf("Enter %d integers\n",n);
+            puts("Enter the elements to be inserted in the tree");
             while(n--){
                 if(scanf("%d",&k)!=1) return 1;
                 root=insert(root,k);
             }
-        }else if(c==2){
-            printf("In   "); walk(root,2); puts("");
-            printf("Pre  "); walk(root,1); puts("");
-            printf("Post "); walk(root,3); puts("");
-        }else if(c==3){
-            puts("Search key");
-            if(scanf("%d",&k)!=1) return 1;
-            puts(found(root,k)?"Found":"Absent");
-        }
-        else puts("Invalid choice");
+            puts("Tree Constructed Successfully!!!");
+        }else if(c>=2 && c<=5){
+            if(!root){ puts("Tree is Empty"); continue; }
+            if(c<5) walk(root,c-1);
+            else{
+                puts("Enter the element:");
+                if(scanf("%d",&k)!=1) break;
+                puts(found(root,k)?"Key is found":"Key Not found");
+            }
+        }else puts("Wrong Choice");
     }
+    clearTree(root);
     return 0;
 }

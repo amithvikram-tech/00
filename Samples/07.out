@@ -1,41 +1,118 @@
-1 Build N  2 Show  3 +End  4 -End
-5 Push  6 Pop  7 Exit
-Enter N
-USN Name Branch Sem Phone
-USN Name Branch Sem Phone
-1 Build N  2 Show  3 +End  4 -End
-5 Push  6 Pop  7 Exit
-B B CS 2 01234
-A A CS 2 01234
-Count 2
-1 Build N  2 Show  3 +End  4 -End
-5 Push  6 Pop  7 Exit
-USN Name Branch Sem Phone
-1 Build N  2 Show  3 +End  4 -End
-5 Push  6 Pop  7 Exit
-C
-1 Build N  2 Show  3 +End  4 -End
-5 Push  6 Pop  7 Exit
-USN Name Branch Sem Phone
-1 Build N  2 Show  3 +End  4 -End
-5 Push  6 Pop  7 Exit
-C
-1 Build N  2 Show  3 +End  4 -End
-5 Push  6 Pop  7 Exit
-B B CS 2 01234
-A A CS 2 01234
-Count 2
-1 Build N  2 Show  3 +End  4 -End
-5 Push  6 Pop  7 Exit
-A
-1 Build N  2 Show  3 +End  4 -End
-5 Push  6 Pop  7 Exit
-B
-1 Build N  2 Show  3 +End  4 -End
-5 Push  6 Pop  7 Exit
-Count 0
-1 Build N  2 Show  3 +End  4 -End
-5 Push  6 Pop  7 Exit
-Empty
-1 Build N  2 Show  3 +End  4 -End
-5 Push  6 Pop  7 Exit
+*----------Student Database-----------*
+1.Create 2.Display 3.Insert 4.Delete 5.Stack 6.Exit
+Enter your choice:
+How many student data you want to create:
+Enter USN,Name,Branch,Sem & Phno:
+Enter USN,Name,Branch,Sem & Phno:
+Enter USN,Name,Branch,Sem & Phno:
+1.Create 2.Display 3.Insert 4.Delete 5.Stack 6.Exit
+Enter your choice:
+-----STUDENT DATA-----
+USN	NAME	BRANCH	SEM	Ph.No.
+092	rohit	ise	3	6789012345
+089	sheshu	ise	3	0987654321
+054	nithin	ise	3	1234567890
+The No.of nodes in the list is:3
+1.Create 2.Display 3.Insert 4.Delete 5.Stack 6.Exit
+Enter your choice:
+------SLL MENU-----
+1.Insert at Front End(First)
+2.Insert at Rear End(Last)
+3.Exit
+Enter your choice:
+Enter USN,Name,Branch,Sem & Phno:
+-----STUDENT DATA-----
+USN	NAME	BRANCH	SEM	Ph.No.
+094	jeevan	ise	3	9000000000
+092	rohit	ise	3	6789012345
+089	sheshu	ise	3	0987654321
+054	nithin	ise	3	1234567890
+The No.of nodes in the list is:4
+------SLL MENU-----
+1.Insert at Front End(First)
+2.Insert at Rear End(Last)
+3.Exit
+Enter your choice:
+List is full / Overflow!!
+-----STUDENT DATA-----
+USN	NAME	BRANCH	SEM	Ph.No.
+094	jeevan	ise	3	9000000000
+092	rohit	ise	3	6789012345
+089	sheshu	ise	3	0987654321
+054	nithin	ise	3	1234567890
+The No.of nodes in the list is:4
+------SLL MENU-----
+1.Insert at Front End(First)
+2.Insert at Rear End(Last)
+3.Exit
+Enter your choice:
+-----STUDENT DATA-----
+USN	NAME	BRANCH	SEM	Ph.No.
+094	jeevan	ise	3	9000000000
+092	rohit	ise	3	6789012345
+089	sheshu	ise	3	0987654321
+054	nithin	ise	3	1234567890
+The No.of nodes in the list is:4
+1.Create 2.Display 3.Insert 4.Delete 5.Stack 6.Exit
+Enter your choice:
+1.Delete from Front End(First)
+2.Delete from End(Last)
+3.Exit
+Enter your choice:
+Front End(first) node is deleted
+-----STUDENT DATA-----
+USN	NAME	BRANCH	SEM	Ph.No.
+092	rohit	ise	3	6789012345
+089	sheshu	ise	3	0987654321
+054	nithin	ise	3	1234567890
+The No.of nodes in the list is:3
+1.Delete from Front End(First)
+2.Delete from End(Last)
+3.Exit
+Enter your choice:
+-----STUDENT DATA-----
+USN	NAME	BRANCH	SEM	Ph.No.
+092	rohit	ise	3	6789012345
+089	sheshu	ise	3	0987654321
+054	nithin	ise	3	1234567890
+The No.of nodes in the list is:3
+1.Create 2.Display 3.Insert 4.Delete 5.Stack 6.Exit
+Enter your choice:
+...SLL used as Stack...
+1.Insert at Front(PUSH)
+2.Delete from Front(POP)
+3.Exit
+Enter your choice:
+Enter USN,Name,Branch,Sem & Phno:
+-----STUDENT DATA-----
+USN	NAME	BRANCH	SEM	Ph.No.
+000	subash	ise	3	0192837465
+092	rohit	ise	3	6789012345
+089	sheshu	ise	3	0987654321
+054	nithin	ise	3	1234567890
+The No.of nodes in the list is:4
+...SLL used as Stack...
+1.Insert at Front(PUSH)
+2.Delete from Front(POP)
+3.Exit
+Enter your choice:
+Front End(first) node is deleted
+-----STUDENT DATA-----
+USN	NAME	BRANCH	SEM	Ph.No.
+092	rohit	ise	3	6789012345
+089	sheshu	ise	3	0987654321
+054	nithin	ise	3	1234567890
+The No.of nodes in the list is:3
+...SLL used as Stack...
+1.Insert at Front(PUSH)
+2.Delete from Front(POP)
+3.Exit
+Enter your choice:
+-----STUDENT DATA-----
+USN	NAME	BRANCH	SEM	Ph.No.
+092	rohit	ise	3	6789012345
+089	sheshu	ise	3	0987654321
+054	nithin	ise	3	1234567890
+The No.of nodes in the list is:3
+1.Create 2.Display 3.Insert 4.Delete 5.Stack 6.Exit
+Enter your choice:
