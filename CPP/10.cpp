@@ -34,9 +34,10 @@ void clearTree(Node *p){
 int main(void){
     int c,n,k;
     for(;;){
-        puts("...BST MENU...\n1.Construct BST\n2.Preorder(DLR)");
+        puts("\n...BST MENU...\n1.Construct BST\n2.Preorder(DLR)");
         puts("3.Inorder(LDR)\n4.Postorder(LRD)\n5.Search an Element");
-        puts("6.Exit\nEnter the choice:");
+        printf("6.Exit\nEnter the choice:");
+        fflush(stdout);
         if(scanf("%d",&c)!=1 || c==6) break;
         if(c==1){
             puts("Enter the number of elements:");
@@ -52,7 +53,8 @@ int main(void){
             if(!root){ puts("Tree is Empty"); continue; }
             if(c<5) walk(root,c-1);
             else{
-                puts("Enter the element:");
+                printf("\nEnter the element:");
+                fflush(stdout);
                 if(scanf("%d",&k)!=1) break;
                 puts(found(root,k)?"Key is found":"Key Not found");
             }

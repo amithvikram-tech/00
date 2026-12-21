@@ -1,0 +1,68 @@
+...MENU...
+1.Insert into Circular Queue
+2.Delete from Circular Queue
+3.Display Circular Queue Contents
+4.Exit
+Enter Your Choice:
+1
+
+Enter the item to be inserted:20
+
+Contents of Circular Queue:
+2
+...MENU...
+1.Insert into Circular Queue
+2.Delete from Circular Queue
+3.Display Circular Queue Contents
+4.Exit
+Enter Your Choice:
+1
+
+Enter the item to be inserted:30
+
+Contents of Circular Queue:
+2	3
+...MENU...
+1.Insert into Circular Queue
+2.Delete from Circular Queue
+3.Display Circular Queue Contents
+4.Exit
+Enter Your Choice:
+3
+Contents of Circular Queue:
+2	3
+...MENU...
+1.Insert into Circular Queue
+2.Delete from Circular Queue
+3.Display Circular Queue Contents
+4.Exit
+Enter Your Choice:
+2
+Item deleted=2
+Contents of Circular Queue:
+3
+...MENU...
+1.Insert into Circular Queue
+2.Delete from Circular Queue
+3.Display Circular Queue Contents
+4.Exit
+Enter Your Choice:
+2
+Item deleted=3
+Circular Queue is empty
+...MENU...
+1.Insert into Circular Queue
+2.Delete from Circular Queue
+3.Display Circular Queue Contents
+4.Exit
+Enter Your Choice:
+2
+Circular Queue underflow
+Circular Queue is empty
+...MENU...
+1.Insert into Circular Queue
+2.Delete from Circular Queue
+3.Display Circular Queue Contents
+4.Exit
+Enter Your Choice:
+4

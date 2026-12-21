@@ -1,0 +1,53 @@
+~~~Menu~~~
+1.Represent and Evaluate a Polynomial P(x,y,z)
+2.Find the sum of two polynomials POLY1(x,y,z)
+3.Exit
+Enter your choice:1
+~~~~Polynomial evaluation P(x,y,z)~~~
+Enter the no of terms in the polynomial:5
+
+	Enter the 1 term:
+		Coef =6
+
+		Enter Pow(x) Pow(y) and Pow(z):2
+2
+1
+
+	Enter the 2 term:
+		Coef =-4
+
+		Enter Pow(x) Pow(y) and Pow(z):0
+1
+5
+
+	Enter the 3 term:
+		Coef =3
+
+		Enter Pow(x) Pow(y) and Pow(z):3
+1
+1
+
+	Enter the 4 term:
+		Coef =2
+
+		Enter Pow(x) Pow(y) and Pow(z):1
+5
+1
+
+	Enter the 5 term:
+		Coef =-2
+
+		Enter Pow(x) Pow(y) and Pow(z):1
+1
+3
+Representation of Polynomial for evaluation:
+6x^2y^2z^1 - 4x^0y^1z^5 + 3x^3y^1z^1 + 2x^1y^5z^1 - 2x^1y^1z^3
+Enter the value of x,y and z: 1
+1
+1
+Result of polynomial evaluation is : 5
+~~~Menu~~~
+1.Represent and Evaluate a Polynomial P(x,y,z)
+2.Find the sum of two polynomials POLY1(x,y,z)
+3.Exit
+Enter your choice:3

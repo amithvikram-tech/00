@@ -5,9 +5,7 @@
 4.Delete
 5.Queue
 6.Exit
-Enter your choice:
-How many employees data you want to create:
-Enter SSN, Name, Dept, Designation,Sal,Ph.No
+Enter your choice: How many employees data you want to create:Enter SSN, Name, Dept, Designation,Sal,Ph.No
 Enter SSN, Name, Dept, Designation,Sal,Ph.No
 1.Create
 2.Display
@@ -15,11 +13,10 @@ Enter SSN, Name, Dept, Designation,Sal,Ph.No
 4.Delete
 5.Queue
 6.Exit
-Enter your choice:
-----EMPLOYEE DATA----
-SSN	NAME	DEPT	DESIGNATION	SAL	Ph.NO.
-123	abc	hr	trainer	40000	1234567890
-456	def	security	security head	20000	0987654321
+Enter your choice: ----EMPLOYEE DATA----
+SSN	NAME	DEPT	DESIGNATION	SAL		Ph.NO.
+123     abc     hr      trainer         40000           1234567890
+456     def     security security head   20000           0987654321
 The no. of nodes in list is: 2
 1.Create
 2.Display
@@ -27,34 +24,30 @@ The no. of nodes in list is: 2
 4.Delete
 5.Queue
 6.Exit
-Enter your choice:
-1.Insert at Front(First)  2.Insert at End(Rear/Last)  3.Exit
-Enter your choice:
-Enter SSN, Name, Dept, Designation,Sal,Ph.No
+Enter your choice: 1.Insert at Front(First)  2.Insert at End(Rear/Last)  3.Exit
+Enter your choice: Enter SSN, Name, Dept, Designation,Sal,Ph.No
 ----EMPLOYEE DATA----
-SSN	NAME	DEPT	DESIGNATION	SAL	Ph.NO.
-ghi	ghi	finance	manager	80000	1234098765
-123	abc	hr	trainer	40000	1234567890
-456	def	security	security head	20000	0987654321
+SSN	NAME	DEPT	DESIGNATION	SAL		Ph.NO.
+ghi     ghi     finance manager         80000           1234098765
+123     abc     hr      trainer         40000           1234567890
+456     def     security security head   20000           0987654321
 The no. of nodes in list is: 3
 1.Insert at Front(First)  2.Insert at End(Rear/Last)  3.Exit
-Enter your choice:
-Enter SSN, Name, Dept, Designation,Sal,Ph.No
+Enter your choice: Enter SSN, Name, Dept, Designation,Sal,Ph.No
 ----EMPLOYEE DATA----
-SSN	NAME	DEPT	DESIGNATION	SAL	Ph.NO.
-ghi	ghi	finance	manager	80000	1234098765
-123	abc	hr	trainer	40000	1234567890
-456	def	security	security head	20000	0987654321
-078	mjk	food	chef	15000	09129823459
+SSN	NAME	DEPT	DESIGNATION	SAL		Ph.NO.
+ghi     ghi     finance manager         80000           1234098765
+123     abc     hr      trainer         40000           1234567890
+456     def     security security head   20000           0987654321
+078     mjk     food    chef            15000           09129823459
 The no. of nodes in list is: 4
 1.Insert at Front(First)  2.Insert at End(Rear/Last)  3.Exit
-Enter your choice:
-----EMPLOYEE DATA----
-SSN	NAME	DEPT	DESIGNATION	SAL	Ph.NO.
-ghi	ghi	finance	manager	80000	1234098765
-123	abc	hr	trainer	40000	1234567890
-456	def	security	security head	20000	0987654321
-078	mjk	food	chef	15000	09129823459
+Enter your choice: ----EMPLOYEE DATA----
+SSN	NAME	DEPT	DESIGNATION	SAL		Ph.NO.
+ghi     ghi     finance manager         80000           1234098765
+123     abc     hr      trainer         40000           1234567890
+456     def     security security head   20000           0987654321
+078     mjk     food    chef            15000           09129823459
 The no. of nodes in list is: 4
 1.Create
 2.Display
@@ -62,30 +55,26 @@ The no. of nodes in list is: 4
 4.Delete
 5.Queue
 6.Exit
-Enter your choice:
-1.Delete from Front(First)  2.Delete from End(Rear/Last)  3.Exit
-Enter your choice:
-Front(first) node is deleted
+Enter your choice: 1.Delete from Front(First)  2.Delete from End(Rear/Last)  3.Exit
+Enter your choice: Front(first) node is deleted
 ----EMPLOYEE DATA----
-SSN	NAME	DEPT	DESIGNATION	SAL	Ph.NO.
-123	abc	hr	trainer	40000	1234567890
-456	def	security	security head	20000	0987654321
-078	mjk	food	chef	15000	09129823459
+SSN	NAME	DEPT	DESIGNATION	SAL		Ph.NO.
+123     abc     hr      trainer         40000           1234567890
+456     def     security security head   20000           0987654321
+078     mjk     food    chef            15000           09129823459
 The no. of nodes in list is: 3
 1.Delete from Front(First)  2.Delete from End(Rear/Last)  3.Exit
-Enter your choice:
-Last(end) entry is deleted
+Enter your choice: Last(end) entry is deleted
 ----EMPLOYEE DATA----
-SSN	NAME	DEPT	DESIGNATION	SAL	Ph.NO.
-123	abc	hr	trainer	40000	1234567890
-456	def	security	security head	20000	0987654321
+SSN	NAME	DEPT	DESIGNATION	SAL		Ph.NO.
+123     abc     hr      trainer         40000           1234567890
+456     def     security security head   20000           0987654321
 The no. of nodes in list is: 2
 1.Delete from Front(First)  2.Delete from End(Rear/Last)  3.Exit
-Enter your choice:
-----EMPLOYEE DATA----
-SSN	NAME	DEPT	DESIGNATION	SAL	Ph.NO.
-123	abc	hr	trainer	40000	1234567890
-456	def	security	security head	20000	0987654321
+Enter your choice: ----EMPLOYEE DATA----
+SSN	NAME	DEPT	DESIGNATION	SAL		Ph.NO.
+123     abc     hr      trainer         40000           1234567890
+456     def     security security head   20000           0987654321
 The no. of nodes in list is: 2
 1.Create
 2.Display
@@ -93,48 +82,36 @@ The no. of nodes in list is: 2
 4.Delete
 5.Queue
 6.Exit
-Enter your choice:
-DLL used as Double Ended Queue
+Enter your choice: DLL used as Double Ended Queue
 1.QUEUE-Insert at Rear & Delete from Front
 2.QUEUE-Insert at Front & Delete from Rear
 3.Exit
-Enter your choice:
+Enter your choice: 1.Insert at Rear  2.Delete from Front  3.Exit
+Enter your choice: Enter SSN, Name, Dept, Designation,Sal,Ph.No
 1.Insert at Rear  2.Delete from Front  3.Exit
-Enter your choice:
-Enter SSN, Name, Dept, Designation,Sal,Ph.No
+Enter your choice: Enter SSN, Name, Dept, Designation,Sal,Ph.No
 1.Insert at Rear  2.Delete from Front  3.Exit
-Enter your choice:
-Enter SSN, Name, Dept, Designation,Sal,Ph.No
+Enter your choice: Front(first) node is deleted
 1.Insert at Rear  2.Delete from Front  3.Exit
-Enter your choice:
-Front(first) node is deleted
+Enter your choice: Front(first) node is deleted
 1.Insert at Rear  2.Delete from Front  3.Exit
-Enter your choice:
-Front(first) node is deleted
-1.Insert at Rear  2.Delete from Front  3.Exit
-Enter your choice:
-DLL used as Double Ended Queue
+Enter your choice: DLL used as Double Ended Queue
 1.QUEUE-Insert at Rear & Delete from Front
 2.QUEUE-Insert at Front & Delete from Rear
 3.Exit
-Enter your choice:
+Enter your choice: 1.Insert at Front  2.Delete from Rear  3.Exit
+Enter your choice: Enter SSN, Name, Dept, Designation,Sal,Ph.No
 1.Insert at Front  2.Delete from Rear  3.Exit
-Enter your choice:
-Enter SSN, Name, Dept, Designation,Sal,Ph.No
+Enter your choice: Last(end) entry is deleted
 1.Insert at Front  2.Delete from Rear  3.Exit
-Enter your choice:
-Last(end) entry is deleted
-1.Insert at Front  2.Delete from Rear  3.Exit
-Enter your choice:
-DLL used as Double Ended Queue
+Enter your choice: DLL used as Double Ended Queue
 1.QUEUE-Insert at Rear & Delete from Front
 2.QUEUE-Insert at Front & Delete from Rear
 3.Exit
-Enter your choice:
-----EMPLOYEE DATA----
-SSN	NAME	DEPT	DESIGNATION	SAL	Ph.NO.
-234	she	computer	hod	30000	234567819
-123	crt	photography	cameraman	30000	78994
+Enter your choice: ----EMPLOYEE DATA----
+SSN	NAME	DEPT	DESIGNATION	SAL		Ph.NO.
+234     she     computer hod             30000           234567819
+123     crt     photography cameraman       30000           78994
 The no. of nodes in list is: 2
 1.Create
 2.Display
@@ -142,4 +119,4 @@ The no. of nodes in list is: 2
 4.Delete
 5.Queue
 6.Exit
-Enter your choice:
+Enter your choice: 

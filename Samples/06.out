@@ -4,6 +4,7 @@
 3.Display Circular Queue Contents
 4.Exit
 Enter Your Choice:
+
 Enter the item to be inserted:
 Contents of Circular Queue:
 2
@@ -13,6 +14,7 @@ Contents of Circular Queue:
 3.Display Circular Queue Contents
 4.Exit
 Enter Your Choice:
+
 Enter the item to be inserted:
 Contents of Circular Queue:
 2	3

@@ -1,6 +1,6 @@
 # B24CS306L lab questions and solutions
 
-Questions are transcribed with spelling and formatting cleaned up. The screenshots show parts of interactive runs. The practice files connect those steps and add exits. Outputs contain program text without terminal input echo.
+Questions are transcribed with spelling and formatting cleaned up. The screenshots show parts of interactive runs. The practice files connect those steps and add exits. The .txt transcripts show what you type alongside the prompts. The .out files contain only program output, so inline prompts can run together when input is redirected.
 
 ## 06  Circular queue of characters
 
@@ -17,7 +17,7 @@ e. Exit.
 
 Choose 1 and enter 20, then choose 1 and enter 30. Each insertion stores the first character of one token. The rest of that token is discarded so it cannot affect the next menu choice. MAX is 5.
 
-[06.in](Samples/06.in) · [06.out](Samples/06.out)
+[Interactive run](Samples/06.txt) · [06.in](Samples/06.in) · [06.out](Samples/06.out)
 
 ~~~c
 #include <stdio.h>
@@ -52,9 +52,15 @@ int main(void){
         puts("2.Delete from Circular Queue");
         puts("3.Display Circular Queue Contents\n4.Exit");
         puts("Enter Your Choice:");
-        if(scanf("%d",&choice)!=1 || choice==4) break;
+        if(scanf("%d",&choice)!=1){
+            if(scanf("%*s")==EOF) break;
+            puts("Invalid Choice");
+            continue;
+        }
+        if(choice==4) break;
         if(choice==1){
-            printf("Enter the item to be inserted:");
+            printf("\nEnter the item to be inserted:");
+            fflush(stdout);
             if(scanf(" %c",&item)!=1) break;
             /* Only the first character of this token is an item. */
             do ch=getchar(); while(ch!=EOF && !isspace(ch));
@@ -83,7 +89,7 @@ e. Exit.
 
 Enter each field on a separate line. The list holds four records. Option 5 uses the front as the top of the stack. Phone numbers are text so that 0987654321 and 6789012345 survive unchanged. The fourth student is reconstructed from the partial screenshot.
 
-[07.in](Samples/07.in) · [07.out](Samples/07.out)
+[Interactive run](Samples/07.txt) · [07.in](Samples/07.in) · [07.out](Samples/07.out)
 
 ~~~c
 #include <stdio.h>
@@ -99,7 +105,7 @@ int count;
 
 void insert(int rear){
     Node **link=&head,*p;
-    if(count==MAX){ puts("List is full / Overflow!!"); return; }
+    if(count==MAX){ puts(rear?"List is full":"List is full / Overflow!!"); return; }
     p=(Node*)malloc(sizeof *p);
     if(!p) exit(1);
     puts("Enter USN,Name,Branch,Sem & Phno:");
@@ -142,7 +148,9 @@ void submenu(int mode){
             puts("1.Delete from Front End(First)\n2.Delete from End(Last)");
         else puts("...SLL used as Stack...\n1.Insert at Front(PUSH)"
                   "\n2.Delete from Front(POP)");
-        puts("3.Exit\nEnter your choice:");
+        puts("3.Exit");
+        printf(mode==3?"3.Enter your Choice:":"Enter your choice: ");
+        fflush(stdout);
         if(scanf("%d",&c)!=1) return;
         if(c==1 || c==2){
             if(mode==5){
@@ -158,7 +166,8 @@ int main(void){
     puts("*----------Student Database-----------*");
     for(;;){
         puts("1.Create 2.Display 3.Insert 4.Delete 5.Stack 6.Exit");
-        puts("Enter your choice:");
+        printf("Enter your choice:");
+        fflush(stdout);
         if(scanf("%d",&c)!=1 || c==6) break;
         if(c==1){
             puts("How many student data you want to create:");
@@ -190,7 +199,7 @@ f. Exit.
 
 Enter each field on a separate line. Option 5 offers both queue directions. The four-node limit applies to every insertion. SSNs and phones retain leading zeros. Multiword designations work. The printed salaries in the manual overflowed a signed 16-bit integer.
 
-[08.in](Samples/08.in) · [08.out](Samples/08.out)
+[Interactive run](Samples/08.txt) · [08.in](Samples/08.in) · [08.out](Samples/08.out)
 
 ~~~c
 #include <stdio.h>
@@ -232,16 +241,17 @@ void display(void){
     if(!head) puts("No Employee data");
     else{
         puts("----EMPLOYEE DATA----");
-        puts("SSN\tNAME\tDEPT\tDESIGNATION\tSAL\tPh.NO.");
+        puts("SSN\tNAME\tDEPT\tDESIGNATION\tSAL\t\tPh.NO.");
         for(p=head;p;p=p->next)
-            printf("%s\t%s\t%s\t%s\t%.15g\t%s\n",p->ssn,p->name,
+            printf("%-7s %-7s %-7s %-15s %-15.15g %s\n",p->ssn,p->name,
                    p->dept,p->job,p->sal,p->ph);
     }
     printf("The no. of nodes in list is: %d\n",count);
 }
 int choice(void){
     int c;
-    puts("Enter your choice:");
+    printf("Enter your choice: ");
+    fflush(stdout);
     return scanf("%d",&c)==1?c:3;
 }
 void submenu(int mode){
@@ -282,10 +292,12 @@ int main(void){
     puts("----------Employee Database-----------");
     for(;;){
         puts("1.Create\n2.Display\n3.Insert\n4.Delete\n5.Queue\n6.Exit");
-        puts("Enter your choice:");
+        printf("Enter your choice: ");
+        fflush(stdout);
         if(scanf("%d",&c)!=1 || c==6) break;
         if(c==1){
-            puts("How many employees data you want to create:");
+            printf("How many employees data you want to create:");
+            fflush(stdout);
             if(scanf("%d",&n)!=1) break;
             if(n<0 || n>MAX-count){ puts("Invalid count"); continue; }
             while(n--) insert(1);
@@ -311,9 +323,9 @@ b. Add POLY1(x,y,z) and POLY2(x,y,z) and store the result in POLYSUM(x,y,z).
 
 Enter a term count, then the coefficient and the powers of x, y and z for each term. The screenshot uses a different polynomial from the question. At (3,3,5) it gives 13,061,250. The printed 19,586 is the remainder modulo 65,536. The question example uses (1,1,1).
 
-[09.in](Samples/09.in) · [09.out](Samples/09.out)
+[Interactive run](Samples/09.txt) · [09.in](Samples/09.in) · [09.out](Samples/09.out)
 
-[09-question.in](Samples/09-question.in) · [09-question.out](Samples/09-question.out)
+[Interactive run](Samples/09-question.txt) · [09-question.in](Samples/09-question.in) · [09-question.out](Samples/09-question.out)
 
 ~~~c
 #include <stdio.h>
@@ -368,12 +380,15 @@ void readPoly(Term *h){
     int n,x,y,z;
     double c;
     int i;
-    puts("Enter the no of terms in the polynomial:");
+    printf("Enter the no of terms in the polynomial:");
+    fflush(stdout);
     if(scanf("%d",&n)!=1 || n<0) exit(1);
     for(i=0;i<n;i++){
-        printf("Enter the %d term:\nCoef =",i+1);
+        printf("\n\tEnter the %d term:\n\t\tCoef =",i+1);
+        fflush(stdout);
         if(scanf("%lf",&c)!=1) exit(1);
-        puts("\nEnter Pow(x) Pow(y) and Pow(z):");
+        printf("\n\t\tEnter Pow(x) Pow(y) and Pow(z):");
+        fflush(stdout);
         if(scanf("%d%d%d",&x,&y,&z)!=3 || x<0 || y<0 || z<0) exit(1);
         add(h,c,x,y,z);
     }
@@ -407,15 +422,17 @@ int main(void){
     init(&a); init(&b); init(&sum);
     for(;;){
         puts("~~~Menu~~~\n1.Represent and Evaluate a Polynomial P(x,y,z)");
-        puts("2.Find the sum of two polynomials POLY1(x,y,z) and POLY2(x,y,z)");
-        puts("3.Exit\nEnter your choice:");
+        puts("2.Find the sum of two polynomials POLY1(x,y,z)");
+        printf("3.Exit\nEnter your choice:");
+        fflush(stdout);
         if(scanf("%d",&c)!=1 || c==3) break;
         if(c==1){
             puts("~~~~Polynomial evaluation P(x,y,z)~~~");
             readPoly(&a);
             puts("Representation of Polynomial for evaluation:");
             show(&a);
-            puts("Enter the value of x,y and z:");
+            printf("Enter the value of x,y and z: ");
+            fflush(stdout);
             if(scanf("%lf%lf%lf",&x,&y,&z)!=3) return 1;
             printf("Result of polynomial evaluation is : %.15g\n",eval(&a,x,y,z));
         }else if(c==2){
@@ -446,9 +463,9 @@ d. Exit.
 
 Enter the count before the keys. Equal keys go right. The screenshot uses 1, 2, 3. Run the question file in a fresh process for the specified twelve keys. Menu options 2, 3 and 4 print one key per line.
 
-[10.in](Samples/10.in) · [10.out](Samples/10.out)
+[Interactive run](Samples/10.txt) · [10.in](Samples/10.in) · [10.out](Samples/10.out)
 
-[10-question.in](Samples/10-question.in) · [10-question.out](Samples/10-question.out)
+[Interactive run](Samples/10-question.txt) · [10-question.in](Samples/10-question.in) · [10-question.out](Samples/10-question.out)
 
 ~~~c
 #include <stdio.h>
@@ -487,9 +504,10 @@ void clearTree(Node *p){
 int main(void){
     int c,n,k;
     for(;;){
-        puts("...BST MENU...\n1.Construct BST\n2.Preorder(DLR)");
+        puts("\n...BST MENU...\n1.Construct BST\n2.Preorder(DLR)");
         puts("3.Inorder(LDR)\n4.Postorder(LRD)\n5.Search an Element");
-        puts("6.Exit\nEnter the choice:");
+        printf("6.Exit\nEnter the choice:");
+        fflush(stdout);
         if(scanf("%d",&c)!=1 || c==6) break;
         if(c==1){
             puts("Enter the number of elements:");
@@ -505,7 +523,8 @@ int main(void){
             if(!root){ puts("Tree is Empty"); continue; }
             if(c<5) walk(root,c-1);
             else{
-                puts("Enter the element:");
+                printf("\nEnter the element:");
+                fflush(stdout);
                 if(scanf("%d",&k)!=1) break;
                 puts(found(root,k)?"Key is found":"Key Not found");
             }
@@ -528,7 +547,7 @@ b. Print all nodes reachable from a given starting node in a directed graph usin
 
 Cities are numbered from 1 to N. Row i, column j means an edge from i to j. BFS lists the other reachable cities. DFS prints discovery edges. As in the manual, Connected means every vertex can be reached from the chosen source. This does not test strong connectivity.
 
-[11.in](Samples/11.in) · [11.out](Samples/11.out)
+[Interactive run](Samples/11.txt) · [11.in](Samples/11.in) · [11.out](Samples/11.out)
 
 ~~~c
 #include <stdio.h>
@@ -560,7 +579,8 @@ void bfs(int s){
 }
 void create(void){
     int i,j;
-    puts("Enter the number of vertices of the digraph:");
+    printf("\nEnter the number of vertices of the digraph: ");
+    fflush(stdout);
     if(scanf("%d",&n)!=1 || n<1 || n>MAX){
         n=0; puts("Invalid size"); return;
     }
@@ -575,14 +595,16 @@ int main(void){
     int c,i,s,all;
     for(;;){
         puts("1.Create Graph\n2.BFS\n3.Check graph connected or not(DFS)");
-        puts("4.Exit\nEnter your choice:");
+        printf("4.Exit\nEnter your choice: ");
+        fflush(stdout);
         if(scanf("%d",&c)!=1 || c==4) break;
         if(c==1){ create(); continue; }
         if(c!=2 && c!=3){ puts("Invalid choice"); continue; }
         if(!n){ puts("Create Graph first"); continue; }
         if(c==2)
-            puts("Enter the source vertex to find other nodes reachable or not:");
-        else puts("Enter the source vertex to find the connectivity:");
+            printf("\nEnter the source vertex to find other nodes reachable or not: ");
+        else printf("\nEnter the source vertex to find the connectivity: ");
+        fflush(stdout);
         if(scanf("%d",&s)!=1) break;
         if(s<1 || s>n){ puts("Invalid vertex"); continue; }
         for(i=1;i<=n;i++) seen[i]=0;
@@ -613,7 +635,7 @@ Write a C program to map keys in K to addresses in L using the remainder method 
 
 The manual fixes m at 100. Choose 1, enter the ID and then the name. Choose 2 to display occupied slots. Slot 99 wraps to 0. A duplicate ID is rejected. The search stops after 100 probes.
 
-[12.in](Samples/12.in) · [12.out](Samples/12.out)
+[Interactive run](Samples/12.txt) · [12.in](Samples/12.in) · [12.out](Samples/12.out)
 
 ~~~c
 #include <stdio.h>
@@ -653,12 +675,15 @@ int main(void){
     Emp e; int c;
     for(;;){
         puts("....HASH FUNCTION MENU....\n1.Insert\n2.Display\n3.Exit");
-        puts("Enter the choice:");
+        printf("Enter the choice:");
+        fflush(stdout);
         if(scanf("%d",&c)!=1 || c==3) break;
         if(c==1){
-            puts("Enter Employee Id:");
+            printf("Enter Employee Id:");
+            fflush(stdout);
             if(scanf("%d",&e.id)!=1) break;
-            puts("Enter Employee Name:");
+            printf("Enter Employee Name:");
+            fflush(stdout);
             if(scanf(" %31[^\n]",e.name)!=1) break;
             insert(e);
         }else if(c==2){

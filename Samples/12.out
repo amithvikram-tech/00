@@ -2,15 +2,11 @@
 1.Insert
 2.Display
 3.Exit
-Enter the choice:
-Enter Employee Id:
-Enter Employee Name:
-....HASH FUNCTION MENU....
+Enter the choice:Enter Employee Id:Enter Employee Name:....HASH FUNCTION MENU....
 1.Insert
 2.Display
 3.Exit
-Enter the choice:
-Contents of hash table
+Enter the choice:Contents of hash table
 H_Value	 Emp_id	 Emp_name
 63	 2463	 sathvik
 ....HASH FUNCTION MENU....

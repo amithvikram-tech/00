@@ -1,0 +1,41 @@
+1.Create Graph
+2.BFS
+3.Check graph connected or not(DFS)
+4.Exit
+Enter your choice: 1
+
+Enter the number of vertices of the digraph: 5
+Enter the adjacency matrix of the graph:
+0 1 0 1 0
+0 0 1 0 0
+1 0 0 0 0
+0 0 1 0 0
+0 0 1 1 0
+1.Create Graph
+2.BFS
+3.Check graph connected or not(DFS)
+4.Exit
+Enter your choice: 3
+
+Enter the source vertex to find the connectivity: 1
+1 -> 2
+2 -> 3
+1 -> 4
+Graph is not Connected
+1.Create Graph
+2.BFS
+3.Check graph connected or not(DFS)
+4.Exit
+Enter your choice: 2
+
+Enter the source vertex to find other nodes reachable or not: 1
+The reachable vertices are:
+2
+4
+3
+The vertex that is not reachable 5
+1.Create Graph
+2.BFS
+3.Check graph connected or not(DFS)
+4.Exit
+Enter your choice: 4

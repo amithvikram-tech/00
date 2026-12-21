@@ -11,7 +11,7 @@ int count;
 
 void insert(int rear){
     Node **link=&head,*p;
-    if(count==MAX){ puts("List is full / Overflow!!"); return; }
+    if(count==MAX){ puts(rear?"List is full":"List is full / Overflow!!"); return; }
     p=(Node*)malloc(sizeof *p);
     if(!p) exit(1);
     puts("Enter USN,Name,Branch,Sem & Phno:");
@@ -54,7 +54,9 @@ void submenu(int mode){
             puts("1.Delete from Front End(First)\n2.Delete from End(Last)");
         else puts("...SLL used as Stack...\n1.Insert at Front(PUSH)"
                   "\n2.Delete from Front(POP)");
-        puts("3.Exit\nEnter your choice:");
+        puts("3.Exit");
+        printf(mode==3?"3.Enter your Choice:":"Enter your choice: ");
+        fflush(stdout);
         if(scanf("%d",&c)!=1) return;
         if(c==1 || c==2){
             if(mode==5){
@@ -70,7 +72,8 @@ int main(void){
     puts("*----------Student Database-----------*");
     for(;;){
         puts("1.Create 2.Display 3.Insert 4.Delete 5.Stack 6.Exit");
-        puts("Enter your choice:");
+        printf("Enter your choice:");
+        fflush(stdout);
         if(scanf("%d",&c)!=1 || c==6) break;
         if(c==1){
             puts("How many student data you want to create:");

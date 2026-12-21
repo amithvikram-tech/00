@@ -1,0 +1,49 @@
+
+...BST MENU...
+1.Construct BST
+2.Preorder(DLR)
+3.Inorder(LDR)
+4.Postorder(LRD)
+5.Search an Element
+6.Exit
+Enter the choice:1
+Enter the number of elements:
+3
+Enter the elements to be inserted in the tree
+1
+2
+3
+Tree Constructed Successfully!!!
+
+...BST MENU...
+1.Construct BST
+2.Preorder(DLR)
+3.Inorder(LDR)
+4.Postorder(LRD)
+5.Search an Element
+6.Exit
+Enter the choice:2
+1
+2
+3
+
+...BST MENU...
+1.Construct BST
+2.Preorder(DLR)
+3.Inorder(LDR)
+4.Postorder(LRD)
+5.Search an Element
+6.Exit
+Enter the choice:5
+
+Enter the element:3
+Key is found
+
+...BST MENU...
+1.Construct BST
+2.Preorder(DLR)
+3.Inorder(LDR)
+4.Postorder(LRD)
+5.Search an Element
+6.Exit
+Enter the choice:6

@@ -30,9 +30,15 @@ int main(void){
         puts("2.Delete from Circular Queue");
         puts("3.Display Circular Queue Contents\n4.Exit");
         puts("Enter Your Choice:");
-        if(scanf("%d",&choice)!=1 || choice==4) break;
+        if(scanf("%d",&choice)!=1){
+            if(scanf("%*s")==EOF) break;
+            puts("Invalid Choice");
+            continue;
+        }
+        if(choice==4) break;
         if(choice==1){
-            printf("Enter the item to be inserted:");
+            printf("\nEnter the item to be inserted:");
+            fflush(stdout);
             if(scanf(" %c",&item)!=1) break;
             /* Only the first character of this token is an item. */
             do ch=getchar(); while(ch!=EOF && !isspace(ch));

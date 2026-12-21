@@ -50,12 +50,15 @@ void readPoly(Term *h){
     int n,x,y,z;
     double c;
     int i;
-    puts("Enter the no of terms in the polynomial:");
+    printf("Enter the no of terms in the polynomial:");
+    fflush(stdout);
     if(scanf("%d",&n)!=1 || n<0) exit(1);
     for(i=0;i<n;i++){
-        printf("Enter the %d term:\nCoef =",i+1);
+        printf("\n\tEnter the %d term:\n\t\tCoef =",i+1);
+        fflush(stdout);
         if(scanf("%lf",&c)!=1) exit(1);
-        puts("\nEnter Pow(x) Pow(y) and Pow(z):");
+        printf("\n\t\tEnter Pow(x) Pow(y) and Pow(z):");
+        fflush(stdout);
         if(scanf("%d%d%d",&x,&y,&z)!=3 || x<0 || y<0 || z<0) exit(1);
         add(h,c,x,y,z);
     }
@@ -89,15 +92,17 @@ int main(void){
     init(&a); init(&b); init(&sum);
     for(;;){
         puts("~~~Menu~~~\n1.Represent and Evaluate a Polynomial P(x,y,z)");
-        puts("2.Find the sum of two polynomials POLY1(x,y,z) and POLY2(x,y,z)");
-        puts("3.Exit\nEnter your choice:");
+        puts("2.Find the sum of two polynomials POLY1(x,y,z)");
+        printf("3.Exit\nEnter your choice:");
+        fflush(stdout);
         if(scanf("%d",&c)!=1 || c==3) break;
         if(c==1){
             puts("~~~~Polynomial evaluation P(x,y,z)~~~");
             readPoly(&a);
             puts("Representation of Polynomial for evaluation:");
             show(&a);
-            puts("Enter the value of x,y and z:");
+            printf("Enter the value of x,y and z: ");
+            fflush(stdout);
             if(scanf("%lf%lf%lf",&x,&y,&z)!=3) return 1;
             printf("Result of polynomial evaluation is : %.15g\n",eval(&a,x,y,z));
         }else if(c==2){

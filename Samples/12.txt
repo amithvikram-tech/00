@@ -1,0 +1,20 @@
+....HASH FUNCTION MENU....
+1.Insert
+2.Display
+3.Exit
+Enter the choice:1
+Enter Employee Id:2463
+Enter Employee Name:sathvik
+....HASH FUNCTION MENU....
+1.Insert
+2.Display
+3.Exit
+Enter the choice:2
+Contents of hash table
+H_Value	 Emp_id	 Emp_name
+63	 2463	 sathvik
+....HASH FUNCTION MENU....
+1.Insert
+2.Display
+3.Exit
+Enter the choice:3

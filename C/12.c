@@ -35,12 +35,15 @@ int main(void){
     Emp e; int c;
     for(;;){
         puts("....HASH FUNCTION MENU....\n1.Insert\n2.Display\n3.Exit");
-        puts("Enter the choice:");
+        printf("Enter the choice:");
+        fflush(stdout);
         if(scanf("%d",&c)!=1 || c==3) break;
         if(c==1){
-            puts("Enter Employee Id:");
+            printf("Enter Employee Id:");
+            fflush(stdout);
             if(scanf("%d",&e.id)!=1) break;
-            puts("Enter Employee Name:");
+            printf("Enter Employee Name:");
+            fflush(stdout);
             if(scanf(" %31[^\n]",e.name)!=1) break;
             insert(e);
         }else if(c==2){

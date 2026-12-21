@@ -4,6 +4,22 @@
 
 Use one source file at a time. The C and CPP folders contain identical programs. In 06 each insertion takes the first character of one token. In 07 and 08 enter one field per line. In 09 and 10 the extra question files cover the data in the problem statements.
 
+## Interactive examples
+
+Each transcript includes the keys entered at the prompts. The .in files are for replay and the .out files are for comparing redirected output.
+
+| Program | Console transcript |
+| --- | --- |
+| 06 | [Circular queue](Samples/06.txt) |
+| 07 | [Student list and stack](Samples/07.txt) |
+| 08 | [Employee list and deque](Samples/08.txt) |
+| 09 | [Screenshot example](Samples/09.txt) · [Question polynomial](Samples/09-question.txt) |
+| 10 | [Screenshot example](Samples/10.txt) · [All twelve keys](Samples/10-question.txt) |
+| 11 | [Directed graph](Samples/11.txt) |
+| 12 | [Hash table](Samples/12.txt) |
+
+The manual shows partial runs. The examples join those operations and include menu exits. Phone numbers keep leading zeros. Salaries retain their entered values. Program 09 prints 13061250 for the screenshot polynomial at (3,3,5) because the manual's 19586 is the result of 16-bit overflow.
+
 ## Download in Windows Command Prompt
 
 Run in a fresh folder. Keep the spaces around -fLO.

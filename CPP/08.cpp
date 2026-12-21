@@ -37,16 +37,17 @@ void display(void){
     if(!head) puts("No Employee data");
     else{
         puts("----EMPLOYEE DATA----");
-        puts("SSN\tNAME\tDEPT\tDESIGNATION\tSAL\tPh.NO.");
+        puts("SSN\tNAME\tDEPT\tDESIGNATION\tSAL\t\tPh.NO.");
         for(p=head;p;p=p->next)
-            printf("%s\t%s\t%s\t%s\t%.15g\t%s\n",p->ssn,p->name,
+            printf("%-7s %-7s %-7s %-15s %-15.15g %s\n",p->ssn,p->name,
                    p->dept,p->job,p->sal,p->ph);
     }
     printf("The no. of nodes in list is: %d\n",count);
 }
 int choice(void){
     int c;
-    puts("Enter your choice:");
+    printf("Enter your choice: ");
+    fflush(stdout);
     return scanf("%d",&c)==1?c:3;
 }
 void submenu(int mode){
@@ -87,10 +88,12 @@ int main(void){
     puts("----------Employee Database-----------");
     for(;;){
         puts("1.Create\n2.Display\n3.Insert\n4.Delete\n5.Queue\n6.Exit");
-        puts("Enter your choice:");
+        printf("Enter your choice: ");
+        fflush(stdout);
         if(scanf("%d",&c)!=1 || c==6) break;
         if(c==1){
-            puts("How many employees data you want to create:");
+            printf("How many employees data you want to create:");
+            fflush(stdout);
             if(scanf("%d",&n)!=1) break;
             if(n<0 || n>MAX-count){ puts("Invalid count"); continue; }
             while(n--) insert(1);

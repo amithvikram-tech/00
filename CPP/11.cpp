@@ -27,7 +27,8 @@ void bfs(int s){
 }
 void create(void){
     int i,j;
-    puts("Enter the number of vertices of the digraph:");
+    printf("\nEnter the number of vertices of the digraph: ");
+    fflush(stdout);
     if(scanf("%d",&n)!=1 || n<1 || n>MAX){
         n=0; puts("Invalid size"); return;
     }
@@ -42,14 +43,16 @@ int main(void){
     int c,i,s,all;
     for(;;){
         puts("1.Create Graph\n2.BFS\n3.Check graph connected or not(DFS)");
-        puts("4.Exit\nEnter your choice:");
+        printf("4.Exit\nEnter your choice: ");
+        fflush(stdout);
         if(scanf("%d",&c)!=1 || c==4) break;
         if(c==1){ create(); continue; }
         if(c!=2 && c!=3){ puts("Invalid choice"); continue; }
         if(!n){ puts("Create Graph first"); continue; }
         if(c==2)
-            puts("Enter the source vertex to find other nodes reachable or not:");
-        else puts("Enter the source vertex to find the connectivity:");
+            printf("\nEnter the source vertex to find other nodes reachable or not: ");
+        else printf("\nEnter the source vertex to find the connectivity: ");
+        fflush(stdout);
         if(scanf("%d",&s)!=1) break;
         if(s<1 || s>n){ puts("Invalid vertex"); continue; }
         for(i=1;i<=n;i++) seen[i]=0;
